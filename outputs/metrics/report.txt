@@ -1,0 +1,37 @@
+AM & FM Project Metrics
+
+--- AM Canal 1 (tono) ---
+P(mensaje) = 5.000000e-01
+P(modulada) = 6.225000e-01
+Relación de Potencias (dB) = 0.95 dB
+SNR (demodulada) = 4.48 dB
+
+--- AM Canal 2 (audio) ---
+P(mensaje) = 1.292568e-01
+P(modulada) = 5.315127e-01
+Relación de Potencias (dB) = 6.14 dB
+SNR (demodulada) = 9.40 dB
+
+--- FM NB Canal 1 ---
+P(mensaje) = 5.000000e-01
+P(modulada) = 4.999909e-01
+Relación de Potencias (dB) = -0.00 dB
+SNR (demodulada) = 1.61 dB
+
+--- FM WB Canal 1 ---
+P(mensaje) = 5.000000e-01
+P(modulada) = 5.017180e-01
+Relación de Potencias (dB) = 0.01 dB
+SNR (demodulada) = 4.98 dB
+
+--- FM NB Canal 2 ---
+P(mensaje) = 1.292568e-01
+P(modulada) = 5.000052e-01
+Relación de Potencias (dB) = 5.88 dB
+SNR (demodulada) = 1.57 dB
+
+--- FM WB Canal 2 ---
+P(mensaje) = 1.292568e-01
+P(modulada) = 5.000230e-01
+Relación de Potencias (dB) = 5.88 dB
+SNR (demodulada) = 0.64 dB
